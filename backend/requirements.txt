@@ -1,0 +1,12 @@
+flask
+flask-cors
+flask-jwt-extended
+supabase
+cryptography
+PyPDF2
+Pillow
+python-dotenv
+pandas
+openpyxl
+bcrypt
+gunicorn

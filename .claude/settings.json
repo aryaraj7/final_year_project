@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Read(//Users/macbook/**)",
+      "Bash(/Users/macbook/flutter/bin/flutter --version)",
+      "Bash(/Users/macbook/flutter/bin/flutter create *)",
+      "Bash(/Users/macbook/flutter/bin/flutter pub *)",
+      "Bash(/Users/macbook/flutter/bin/flutter analyze *)",
+      "Bash(python3 -c \"import secrets; print\\(secrets.token_hex\\(32\\)\\); print\\(secrets.token_hex\\(32\\)\\)\")",
+      "Bash(flutter devices *)",
+      "Bash(which flutter *)",
+      "Read(//opt/**)",
+      "Bash(open ios/Runner.xcworkspace)",
+      "Bash(open -a Xcode \"/Users/macbook/Documents/final_year_project/muse_app/ios/Runner.xcworkspace\")",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(lsof -iTCP:5001 -sTCP:LISTEN -n -P)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(curl -s -m 4 http://192.168.1.5:5001/api/ -o /dev/null -w \"HTTP %{http_code}\\\\n\")",
+      "Read(//private/tmp/**)",
+      "Read(//tmp/**)",
+      "Bash(brew link *)",
+      "Bash(/usr/local/bin/pod --version)",
+      "Bash(pod --version)",
+      "Bash(awk '{print \"xcodebuild CPU%:\", $3}')",
+      "Bash(awk '{print $11}')",
+      "Bash(pkill -f \"flutter_tools.snapshot run\")",
+      "Bash(pkill -f \"xcodebuild\")",
+      "Bash(open -a \"Keychain Access\")",
+      "Bash(curl -s -m 4 http://127.0.0.1:5001/api/ -o /dev/null -w \"local HTTP %{http_code}\\\\n\")",
+      "Bash(/usr/libexec/ApplicationFirewall/socketfilterfw --getglobalstate)",
+      "Bash(/usr/libexec/ApplicationFirewall/socketfilterfw --getblockall)",
+      "Bash(curl -s -m 12 -X POST http://127.0.0.1:5001/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@muse.edu\",\"password\":\"Admin@1234\"}' -w \"\\\\nHTTP %{http_code}\\\\n\")",
+      "Bash(echo \"current Mac IP: $\\(ipconfig getifaddr en0\\)\")",
+      "Bash(break)",
+      "Bash(echo \"Mac IP: $\\(ipconfig getifaddr en0\\)  | app: $\\(grep -oE '192\\\\.168\\\\.[0-9.]+' /Users/macbook/Documents/final_year_project/muse_app/lib/services/api_service.dart)",
+      "Bash(curl -s -m6 -X POST http://192.168.1.5:5001/api/auth/login -H \"Content-Type: application/json\" -d '{\"email\":\"admin@muse.edu\",\"password\":\"Admin@1234\"}' -o /dev/null -w \"login via LAN IP: HTTP %{http_code}\\\\n\")",
+      "Bash(git rm *)",
+      "Bash(git add *)",
+      "Bash(grep -E \"\\\\.env$|venv/|__pycache__|oracleJdk|/build/|Pods/\")",
+      "Bash(grep -E \"\\(^|/\\)\\\\.env$|venv/|__pycache__|\\\\.pyc$|oracleJdk|/build/|Pods/|\\\\.dart_tool\")"
+    ],
+    "additionalDirectories": [
+      "/Users/macbook/Documents/final_year_project/.git"
+    ]
+  }
+}
